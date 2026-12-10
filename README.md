@@ -44,15 +44,11 @@ This package is part of the OpenFlex full-body humanoid robot platform ecosystem
 ---
 
 ## 📞 Contact Us
-
-### Chengdu Changshu Robot Co., Ltd.
-**Chengdu Changshu Robotics Co., Ltd.**
-
+### FOXTECH
 | Contact | Information |
-|---------|-------------|
-| 📧 Email | openarmrobot@gmail.com |
-| 📱 Phone/WeChat | +86-17746530375 |
-| 🌐 Website | https://openarmx.com/ |
-| 🌐 Docs | http://docs.openarmx.com/ |
-| 📍 Address | Tianjin Xiqing District · Daochao Robot Experience Base (City of Tomorrow) · Tianjin Humanoid Robot Center |
-| 👤 Contact Person | Mr. Wang |
+|---------|------|
+| 📧 Email | support1@foxtechrobot.com |
+| 📱 Phone / WhatsApp | +86 186 9812 6104 |
+| 📍 Address | No.1 Plant, HIGHLAND Industrial Park, No.35 Cai Zhi Road, Xuefu Industrial Zone, Xiqing District, Tianjin,China. |
+| 👤 Contact Person | Anni Zhang |
+| 🛒 Get it | [Buy Now](https://store.foxtech.com/agility-a2-flex-vr-teleoperation-system-27-dof-open-source-wheeled-dual-arm-robot/?utm_source=github&utm_medium=foxtech-robotics&utm_campaign=agility-Robotic-Arm) ・ [Learn More](https://www.foxtechrobotics.com/agility-a2-flex-vr-teleoperation-system-27-dof-open-source-wheeled-dual-arm-robot.html?utm_source=github&utm_medium=foxtech-robotics&utm_campaign=agility-Robotic-Arm) |
